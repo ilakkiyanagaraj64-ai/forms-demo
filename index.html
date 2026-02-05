@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Course Registration Form</h1>
+ <form action="">
+   <fieldset><legend>Personal Details</legend>
+    <table>
+        <tr>
+<td><label for="fname">First Name</label></td>
+<td><input name="fname" id="fname" type="text" placeholder="Ex:Ilakkiya" required /></td></tr><br>
+ <tr><td><label for="sname">Surname</label></td>
+<td><input name="sname" id="sname" type="text" placeholder="Ex:Nagaraj" /></td></tr><br>
+<tr><td><label for="mobnum">Mobile Number</label></td>
+<td><input name="mobnum" id="mobnum" type="tel" placeholder="Ex:1234567890" /></td></tr><br>
+<tr><td><label for="email">Email</label></td>
+<td><input name="email" id="email" type="text" placeholder="wyz@gmail.com" /></td></tr><br>
+<tr><td><label for="password">password</label></td>
+<td><input name="password" id="password" type="password" placeholder="min 8 characters" /></td></tr><br>
+<tr><td><label  for="cpassword">Confirm Password</label></td>
+<td><input name="cpassword" id="cpassword" type="password" placeholder="min 8 characters" /></td></tr><br>
+<tr><td><label for="dob">DOB</label></td>
+<td><input name="dob" id="dob" type="date" /></td></tr><br>
+<tr><td><label for="age">Age</label></td>
+<td><input name="age" id="age" type="number" min="18" max="65"/></td></tr><br>
+<tr><td><label for="gender">Gender</label></td>
+<td><input name="gender" id="gender" type="radio" value="male"/><label for="">Male</label></td>
+<td><input name="gender" id="gender" type="radio" value="female"/><label for="">Female</label></td>
+<td><input name="gender" id="gender" type="radio" value="Others"/><label for="">Others</label></td></tr><br>
+<tr><td><label for="slctcnty">Select Country</label>
+<td><select name="slctcnty" id="slctcnty">
+<option value="INDIA">INDIA</option>
+<option value="USA">USA</option>
+<option value="UAE">UAE</option>
+<option value="SINGAPORE">SINGAPORE</option>
+</select></td></tr><br>
+<tr><td><label for="upldpic">Upload PIcture</label></td>
+<td><input name="upldpic" id="upldpic" type="file" /></td></tr><br>
+</table>
+</fieldset>
+
+
+
+
+<fieldset>
+<legend>Course Details</legend>
+    
+    <table>
+
+<tr><td><label for="slct course">Select Course</label></td>
+<td><select name="slct course" id="slct course">
+<option value="Python Full Stack">Python Full Stack</option>
+<option value="Java Full stack">Java Full stack</option>
+
+</select></td></tr><br>
+<tr><td><label for="Dlvymode">Delivery Mode</label></td>
+<td><input name="Dlvymode" id="Dlvymode" type="checkbox" value="online"><label for="">online</label></td>
+<td><input name="Dlvymode" id="Dlvymode" type="checkbox" value="offline"><label for="">offline</label><br>
+<tr><td><label for="insname">Institute Name</label></td>
+<td><input name="insname" id="insname" type="text"><br>
+<tr><td><label for="cmt">Comments</label></td></tr><br>
+<tr><td><textarea name="cmt" id="cmt" rows="2" cols="50"></textarea></td></tr><br>
+<tr><td><input type="reset" /></td>
+<td><input type="submit" /></td></tr>
+
+</table>
+</fieldset>
+
+
+ </form>
+</body>
+</html>
